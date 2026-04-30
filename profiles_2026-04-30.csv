@@ -1,0 +1,13 @@
+id,name,gender,gender_probability,age,age_group,country_id,country_name,country_probability,created_at
+019ddd6c-a029-73dd-9aa8-f4da4cf34cea,Harriet Tubman,female,1,82,senior,LR,LR,0.16006099833286694,2026-04-30 08:06:16
+019dd8a1-22c1-751b-8946-105d4b27c9d2,Elon Musk,male,1,70,senior,MY,MY,0.7142857142857144,2026-04-29 09:45:32
+019dd68d-d86b-74a5-95f9-be83b80bc897,Alice Chen,female,0.97,28,adult,US,United States,0.89,2026-04-29 00:05:13
+019dd68d-d86e-717a-bf71-9802905cef9e,Brian Okafor,male,0.95,34,adult,NG,Nigeria,0.92,2026-04-29 00:05:13
+019dd68d-d870-7227-9375-626c946ddf6a,Carla Mendes,female,0.98,26,adult,BR,Brazil,0.91,2026-04-29 00:05:13
+019dd68d-d872-7276-8df6-fae13526244a,David Kim,male,0.93,31,adult,KR,South Korea,0.88,2026-04-29 00:05:13
+019dd68d-d874-74ff-b7cd-9b1d0bcc52da,Emma Johnson,female,0.99,22,young-adult,GB,United Kingdom,0.87,2026-04-29 00:05:13
+019dd68d-d876-718f-9db2-a49f4f4b514b,Fatima Al-Hassan,female,0.96,29,adult,NG,Nigeria,0.94,2026-04-29 00:05:13
+019dd68d-d878-744e-838d-1b98565b3880,George Adeyemi,male,0.91,45,middle-aged,NG,Nigeria,0.93,2026-04-29 00:05:13
+019dd68d-d879-730e-86db-e45c192c3743,Hannah Schmidt,female,0.98,19,young-adult,DE,Germany,0.9,2026-04-29 00:05:13
+019dd68d-d87b-76e2-b8fb-454e1f2c603f,Ikenna Eze,male,0.94,27,adult,NG,Nigeria,0.96,2026-04-29 00:05:13
+019dd68d-d87d-740a-af88-29eb8f0ab303,Julia Weber,female,0.97,33,adult,DE,Germany,0.91,2026-04-29 00:05:13

@@ -1,0 +1,22 @@
+{
+  "name": "insighta-cli",
+  "version": "3.0.0",
+  "description": "Insighta Labs+ CLI — manage profiles from your terminal",
+  "type": "module",
+  "bin": {
+    "insighta": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "axios": "^1.6.5",
+    "chalk": "^5.3.0",
+    "ora": "^8.0.1",
+    "inquirer": "^9.2.12",
+    "open": "^10.0.3",
+    "table": "^6.8.1"
+  }
+}
